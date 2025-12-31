@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roblox - FantasticWorld</title>
+
+<link rel="stylesheet" href="./styles/style.css">
+<link rel="stylesheet" href="./styles/mobile.css">  
+
+<style>
+body.roblox-page {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #7bb1ac; /* cor de fundo */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    position: relative;
+}
+
+/* Menu simples */
+.roblox-menu {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    z-index: 10; /* garante que fique acima do container */
+}
+
+.roblox-menu a {
+    text-decoration: none;
+    color: #fff;
+    background: #333;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.roblox-menu a:hover {
+    background: #555;
+}
+
+/* Container principal */
+.roblox-container {
+    width: 80%;
+    max-width: 800px;
+    background: rgba(255,255,255,0.95);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    z-index: 1;
+}
+
+.roblox-header {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.roblox-button {
+    display: inline-block;
+    padding: 15px 25px;
+    background: #333;
+    color: #fff;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.roblox-button:hover {
+    background: #555;
+}
+</style>
+
+</head>
+<body class="roblox-page">
+
+<!-- Menu para voltar à página inicial -->
+<div class="roblox-menu">
+    <a href="index.html">Início</a>
+</div>
+
+<!-- Container principal com apenas um botão -->
+<div class="roblox-container">
+    <div class="roblox-header">Jogue Roblox com Amigos</div>
+
+    <!-- Botão único para abrir o jogo Roblox -->
+    <a class="roblox-button" href="https://www.roblox.com">
+        Entrar no Jogo
+    </a>
+</div>
+
+</body>
+</html>
+
+
+
+
